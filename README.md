@@ -1,4 +1,4 @@
-# Learning Habits or Learning Shortcuts? Predicting Student Productivity with Linear Regression and Random Forest
+# Learning Habits or Learning Shortcuts? Predicting Student Productivity from Digital Distraction with Linear Regression and Random Forest on Synthetic Data
 
 CPCS-433 Machine Learning course project, Faculty of Computing and Information Technology, King Abdulaziz University (Fall 2026).
 
