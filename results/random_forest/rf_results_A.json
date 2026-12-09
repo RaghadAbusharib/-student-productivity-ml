@@ -1,0 +1,21 @@
+{
+  "model": "Random Forest",
+  "experiment": "A",
+  "n_features": 16,
+  "test_MAE": 1.9820451249999997,
+  "test_RMSE": 2.5144131525104423,
+  "test_R2": 0.975456144789979,
+  "cv_MAE_mean": 2.0276516656249997,
+  "cv_MAE_std": 0.039760211674376586,
+  "cv_RMSE_mean": 2.55865698789472,
+  "cv_RMSE_std": 0.049132630207547275,
+  "cv_R2_mean": 0.9746871109570134,
+  "cv_R2_std": 0.0010574879208751805,
+  "best_params": {
+    "max_depth": null,
+    "max_features": 1.0,
+    "min_samples_leaf": 1,
+    "n_estimators": 200
+  },
+  "tuning_time_min": 40.07617348432541
+}

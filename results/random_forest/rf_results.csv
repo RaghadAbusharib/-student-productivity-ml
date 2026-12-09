@@ -1,0 +1,3 @@
+experiment,n_features,test_MAE,test_RMSE,test_R2,cv_MAE_mean,cv_RMSE_mean,cv_RMSE_std,cv_R2_mean,tuning_time_min
+A,16,1.982,2.5144,0.9755,2.0277,2.5587,0.0491,0.9747,40.0762
+B,14,5.7896,6.8028,0.8203,5.8492,6.8764,0.0746,0.8172,34.2913

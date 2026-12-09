@@ -1,0 +1,17 @@
+removed_feature,Linear Regression,Random Forest
+study_hours_per_day,0.5435,0.5478
+focus_score,0.1624,0.1563
+sleep_hours,0.1146,0.1073
+phone_usage_hours,0.1137,0.104
+stress_level,0.0371,0.0279
+attendance_percentage,0.0306,0.0222
+gender,-0.0,-0.0002
+breaks_per_day,-0.0,-0.0003
+assignments_completed,0.0,-0.0003
+age,-0.0,-0.0003
+gaming_hours,0.0,-0.0005
+coffee_intake_mg,0.0,-0.0006
+social_media_hours,-0.0,-0.0006
+youtube_hours,0.0,-0.0006
+final_grade,0.0,-0.0006
+exercise_minutes,0.0,-0.0006
