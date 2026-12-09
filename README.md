@@ -55,8 +55,8 @@ Random seed: `random_state = 42` throughout.
 
 | Model | Experiment | R² | RMSE | MAE |
 |---|---|---|---|---|
-| Linear Regression | A | 1.0000 | | |
-| Linear Regression | B | | | |
+| Linear Regression | A | 1.0000 | 0.0029 | 0.0025 |
+| Linear Regression | B | 0.8376 | 6.4682 | 5.5968 |
 | Random Forest | A | 0.9755 | 2.51 | 1.98 |
 | Random Forest | B | 0.8203 | 6.80 | 5.79 |
 
