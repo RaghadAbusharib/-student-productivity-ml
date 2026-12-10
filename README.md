@@ -35,8 +35,9 @@ data/
   split_ids.csv                   Train/test assignment of each student (80/20, created in notebook 01)
   feature_sets.json               Feature lists for Experiments A and B (created in notebook 01)
 results/
-  random_forest/                  Metrics, best hyperparameters, figures
-  ablation/                       Ablation table and figure
+  linear_regression/              Metrics, permutation importance, figures
+  random_forest/                  Metrics, best hyperparameters, permutation importance, figures
+  ablation/                       Ablation table and figure (training CV and test, both models)
 ```
 
 ## How to run
@@ -60,16 +61,16 @@ Random seed: `random_state = 42` throughout.
 | Random Forest | A | 0.9755 | 2.51 | 1.98 |
 | Random Forest | B | 0.8203 | 6.80 | 5.79 |
 
-Ablation study (drop in test R² when one feature is removed):
+Ablation study (drop in R² when one feature is removed; mean of 10-fold CV on the training set, and test set):
 
-| Removed feature | Linear Regression | Random Forest |
-|---|---|---|
-| study_hours_per_day | 0.544 | 0.548 |
-| focus_score | 0.162 | 0.156 |
-| sleep_hours | 0.115 | 0.107 |
-| phone_usage_hours | 0.114 | 0.104 |
-| stress_level | 0.037 | 0.028 |
-| attendance_percentage | 0.031 | 0.022 |
-| each of the other 10 features | ≈ 0 | ≈ 0 |
+| Removed feature | LR (train CV) | LR (test) | RF (train CV) | RF (test) |
+|---|---|---|---|---|
+| study_hours_per_day | 0.543 | 0.544 | 0.544 | 0.548 |
+| focus_score | 0.166 | 0.162 | 0.159 | 0.156 |
+| sleep_hours | 0.117 | 0.115 | 0.108 | 0.107 |
+| phone_usage_hours | 0.111 | 0.114 | 0.102 | 0.104 |
+| stress_level | 0.037 | 0.037 | 0.027 | 0.028 |
+| attendance_percentage | 0.031 | 0.031 | 0.022 | 0.022 |
+| each of the other 10 features | ≈ 0 | ≈ 0 | ≈ 0 | ≈ 0 |
 
 Among the digital-use features, only total phone usage contributes to the productivity score in this dataset; social media, YouTube and gaming hours have no effect.
