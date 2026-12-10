@@ -1,0 +1,17 @@
+,perm_A,perm_B
+study_hours_per_day,1.0784,1.0829
+focus_score,0.3246,
+sleep_hours,0.2286,0.2251
+phone_usage_hours,0.2286,0.2283
+stress_level,0.0737,0.0771
+attendance_percentage,0.0611,0.0663
+final_grade,0.0,
+assignments_completed,0.0,0.0
+exercise_minutes,0.0,-0.0
+gaming_hours,0.0,-0.0
+coffee_intake_mg,0.0,-0.0
+gender,0.0,0.0001
+age,-0.0,-0.0
+social_media_hours,-0.0,-0.0
+breaks_per_day,-0.0,0.0
+youtube_hours,-0.0,0.0

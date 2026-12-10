@@ -1,0 +1,3 @@
+experiment,n_features,test_MAE,test_RMSE,test_R2,cv_MAE_mean,cv_RMSE_mean,cv_RMSE_std,cv_R2_mean,training_time_min
+A,16,0.0025,0.0029,1.0,0.0025,0.0029,0.0,1.0,0.0477
+B,14,5.5968,6.4682,0.8376,5.6708,6.555,0.0462,0.8339,0.0058
